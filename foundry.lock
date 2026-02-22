@@ -1,0 +1,32 @@
+{
+  "lib/ccip": {
+    "rev": "8c94ed47c5a437cd51921b42b907cb6364882023"
+  },
+  "lib/chainlink-brownie-contracts": {
+    "tag": {
+      "name": "1.3.0",
+      "rev": "5cb41fbc9b525338b6098da5ea7dd0b7e92f89e4"
+    }
+  },
+  "lib/chainlink-ccip": {
+    "tag": {
+      "name": "solana-artifacts-localtest-499241536dea",
+      "rev": "499241536dea6cdc3a02204c2a8ad3521772bc47"
+    }
+  },
+  "lib/chainlink-local": {
+    "tag": {
+      "name": "v0.2.7-beta",
+      "rev": "585ae93ebb0e92d35c732711ed16bb4729cb04dc"
+    }
+  },
+  "lib/forge-std": {
+    "tag": {
+      "name": "v1.14.0",
+      "rev": "1801b0541f4fda118a10798fd3486bb7051c5dd6"
+    }
+  },
+  "lib/openzeppelin-contracts": {
+    "rev": "a1a0a67a2050f5b0edac2bb64ba679cb07a88943"
+  }
+}
